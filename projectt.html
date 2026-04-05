@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>guss game</title>
+    <style>
+      body {
+        background-color: #fef2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        color: #333;
+      }
+
+      .game-container {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        padding: 2rem;
+        text-align: center;
+        max-width: 400px;
+        width: 90%;
+      }
+      h1 {
+        color: #2c3e50;
+      }
+      .game-area {
+        margin-bottom: 1rem;
+      }
+      input {
+        padding: 0.7rem;
+        width: 60%;
+        border: 1px solid #dddd;
+        border-radius: 5px;
+        font-size: 1rem;
+        margin-right: 0.5rem;
+      }
+      button {
+        padding: 0.7rem 1.25rem;
+        border: none;
+        border-radius: 5px;
+        background-color: #3498db;
+        color: white;
+        cursor: pointer;
+      }
+      #newgame {
+        margin-top: 0.5rem;
+      }
+      .feedback {
+        margin: 1rem 0;
+        font-size: 1.1rem;
+        min-height: 1.5rem;
+      }
+      .attemts {
+        font-weight: bold;
+        color: #7f8c8d;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>gues the game</h1>
+      <p>i`m the think num b/w 1to 100</p>
+      <div class="game-area">
+        <input type="number" id="guesinput" placeholder="gues the number" />
+        <button id="submitg">submit</button>
+        <button id="newgame">new game</button>
+      </div>
+      <div class="feedback" id="feedback"></div>
+      <div class="attemts" id="attemts"></div>
+    </div>
+    g
+
+    <script src="projectt.html"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project4</title>
+    <link rel="stylesheet" href="project4s.css" />
+  </head>
+  <body>
+    <div class="calculator-card">
+      <div class="calculator">
+        <h1>BMI calculator</h1>
+        <p>check your body mass</p>
+
+        <div class="input-group">
+          <label for="heigth">heigth(cm)</label>
+          <input type="number" id="heigth" placeholder="e.g 160" />
+        </div>
+        <div class="input-group">
+          <label for="weigth">weigth(kg)</label>
+          <input type="number" id="weigth" placeholder="e.g 90" />
+        </div>
+        <button id="calculatebtn">BMI</button>
+        <div class="result-container">
+          <div class="result-value">--</div>
+          <div class="feedback" id="BMI category">inter your details</div>
+        </div>
+        <div class="bmi-scale">
+          <div class="scale-item-under">under  <span>18.5</span></div>
+          <div class="scale-item-normal">normal <span>18.5-24.9</span></div>
+          <div class="scale-item-over">over  <span>25-29.8</span></div>
+          <div class="scale-item-obese">obese <span>>=30</span></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="project4s.js"></script>
+  </body>
+</html>
